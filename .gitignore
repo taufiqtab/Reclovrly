@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+rclone.conf
+*.sql
+*.sql.gz
+*.sql.zst
+*.part
+*.log
+__pycache__/
+*.py[cod]
+state.json
